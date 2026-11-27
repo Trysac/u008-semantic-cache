@@ -1,7 +1,6 @@
 # semantic-cache
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-semantic-cache)](https://pypi.org/project/trysac-semantic-cache/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-semantic-cache)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u008-semantic-cache/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u008-semantic-cache/actions/workflows/ci.yml)
 
 Cache LLM responses by embedding cosine similarity with an exact-key fast path, TTL, tenant namespaces, LRU eviction and explicit invalidation
@@ -12,10 +11,12 @@ Repeated or paraphrased questions sent to an LLM cost money and latency on every
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-semantic-cache
+pip install "git+https://github.com/Trysac/u008-semantic-cache"
 # or
-uv add trysac-semantic-cache
+uv add "git+https://github.com/Trysac/u008-semantic-cache"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
